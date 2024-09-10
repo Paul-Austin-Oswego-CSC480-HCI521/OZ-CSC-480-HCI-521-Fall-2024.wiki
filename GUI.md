@@ -11,7 +11,7 @@ This is the main page for info for the GUI team. Feel free to add anything :smil
      - The command prompt can be found by searching for `cmd` in the start menu.
   
 3. Install git if it is not installed
-     - Check if git is installed by entering `git version`
+     - Check if git is installed by entering `git --version`
           - If git is installed the command prompt will show the version number
           - If the command prompt says that git is an unknown command, git is not installed
           - If git is installed you can skip installing GitHub Desktop
