@@ -36,7 +36,7 @@
 
 # Commit changes
 * if you make any changes and want to commit them to gui-init, save your files and:
-* navigate to source control (left side-bar)
+* in VSCode, navigate to source control (left side-bar)
 * under "Changes", click the + icon on each file you want included in the commit
 * write description of changes and click commit
 * sync changes
