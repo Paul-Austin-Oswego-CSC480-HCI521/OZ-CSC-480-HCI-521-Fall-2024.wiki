@@ -10,7 +10,7 @@
 * On GitHub.com, navigate to the PavlAvstin/OZ-CSC-480-HCI-521-Fall-2024 repository.
 * In the top-right corner of the page, click Fork.
   * Uncheck "Copy the main branch only"
-  * Click create fork
+  * Click "Create Fork"
 
 ***
 
@@ -18,7 +18,7 @@
 # Clone the forked repo
 * You are now looking at a fork of the OZ-CSC-480-HCI-521-Fall-2024 repo, but you still need to download it to your pc.
 * Click "Code"
-* Clone the repo
+* Clone the repo by following [these instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository?tool=webui#cloning-a-repository)
 * Open in VSCode
 
 ***
@@ -35,7 +35,7 @@
 
 
 # Commit changes
-* if you make any changes and want to commit them to gui-init, save files and:
+* if you make any changes and want to commit them to gui-init, save your files and:
 * navigate to source control (left side-bar)
 * under "Changes", click the + icon on each file you want included in the commit
 * write description of changes and click commit
