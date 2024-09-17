@@ -16,7 +16,7 @@
 
 
 # Clone the forked repo
-* You
+* You are now looking at a fork of the OZ-CSC-480-HCI-521-Fall-2024 repo, but you still need to download it to your pc
 * Click "Code"
 * Clone the repo
 * Open in VSCode
