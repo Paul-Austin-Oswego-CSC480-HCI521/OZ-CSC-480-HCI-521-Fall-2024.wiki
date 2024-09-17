@@ -1,5 +1,12 @@
+# Delete your branch
+* If you created your own branch and downloaded it to your pc, delete the OZ-CSC-480-HCI-521-Fall-2024 folder in your file explorer.
+  * To find where you downloaded it to, open VSCode -> File -> open recent (here you can see the file path)
+* The extra branches on GitHub have already been removed.
+
+***
+
+
 # Fork the repo
-* If you cloned the repo, delete the folders from where they were downloaded to.
 * On GitHub.com, navigate to the PavlAvstin/OZ-CSC-480-HCI-521-Fall-2024 repository.
 * In the top-right corner of the page, click Fork.
   * Uncheck "Copy the main branch only"
@@ -9,6 +16,7 @@
 
 
 # Clone the forked repo
+* You
 * Click "Code"
 * Clone the repo
 * Open in VSCode
