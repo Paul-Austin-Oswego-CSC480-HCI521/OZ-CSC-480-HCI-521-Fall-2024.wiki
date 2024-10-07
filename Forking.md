@@ -45,14 +45,26 @@
 
 
 # Sync Fork with Original Repo
-* By doing this, you will be able to “fetch” the original repo. This means you can update your code to whatever is in the original repository. 
+By doing this, you will be able to “fetch” the original repo. This means you can update your code to whatever is in the original repository. 
 * 1. Open your cloned repository
 * 2. Open the terminal inside your repository
 * 3. Run this command
   * git remote add upstream https://github.com/Paul-Austin-Oswego-CSC480-HCI521/OZ-CSC-480-HCI-521-Fall-2024 
-
 * 4. Check if it worked
   * git remote -v 
   * If there is an upstream value, then you have added it
 
+***
 
+
+# Fetching + Merging:
+To fetch is to grab the changes in the original repo (this)
+To merge is to combine your own forked repo with the changes in the original repo 
+
+* I. Through the website
+  * If you go to your forked repo in the website, then you can click “sync fork” and it’ll work
+* II. Through Terminal 
+  * Fetch the upstream branch
+    * git fetch upstream
+  * Merge upstream with your current branch
+    * git merge upstream/[branch-name]
