@@ -40,3 +40,19 @@
 * under "Changes", click the + icon on each file you want included in the commit
 * write description of changes and click commit
 * sync changes
+
+***
+
+
+# Sync Fork with Original Repo
+* By doing this, you will be able to “fetch” the original repo. This means you can update your code to whatever is in the original repository. 
+* 1. Open your cloned repository
+* 2. Open the terminal inside your repository
+* 3. Run this command
+  * git remote add upstream https://github.com/Paul-Austin-Oswego-CSC480-HCI521/OZ-CSC-480-HCI-521-Fall-2024 
+
+* 4. Check if it worked
+  * git remote -v 
+  * If there is an upstream value, then you have added it
+
+
