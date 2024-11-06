@@ -1,5 +1,15 @@
 # API Endpoints in Backend
 
+## API Endpoints for `/projects`
+
+| Method   | Endpoint                   | Description                | Request Body              | Response Status & Body                                              |
+|----------|----------------------------|----------------------------|---------------------------|---------------------------------------------------------------------|
+| `GET`    | `/projects`                | Get all projects           | None                      | `200 OK`, JSON array of projects                                        |
+| `POST`   | `/projects`                | Create a new project       | Project JSON              | `201 Created`, JSON of created project                                 |
+| `PUT`    | `/projects/{project_id}`   | Update a project's status  | JSON with `status`        | `200 OK`, JSON of updated project                                      |
+| `DELETE` | `/projects/{project_id}`   | Delete a project by ID     | None                      | `204 No Content`, no body                                           |
+| `GET`    | `/projects/{project_id}`   | Get a project by ID        | None                      | `200 OK`, JSON of project or `404 Not Found` if project doesn't exist  |
+
 ## API Endpoints for `/tasks`
 
 | Method   | Endpoint                   | Description                | Request Body              | Response Status & Body                                              |
