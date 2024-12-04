@@ -22,6 +22,8 @@ Example Response:
 | `PUT`    | `/projects/{project_id}`   | Update a project           | Updated Project JSON      | `200 OK`, JSON of updated project <br> `404 Not Found`, if project doesn't exist |
 | `DELETE` | `/projects/{project_id}`   | Delete a project by ID     | None                      | `204 No Content`, no body <br> `404 Not Found`, if project doesn't exist |
 | `GET`    | `/projects/{project_id}`   | Get a project by ID        | None                      | `200 OK`, Project JSON <br> `404 Not Found`, if project doesn't exist |
+| `PUT`    | `/trash/{projectId}`       | Trash a project by ID      | None                      | `204 No Content`, JSON of trashed project <br> `404 Not Found` if project doesn't exist |
+| `PUT`    | `/restore/{projectId}}`    | Restore a project by ID    | None                      | `204 No Content`, JSON of restored project <br> `404 Not Found` if project doesn't exist |
 
 Example Project JSON Body:
 ```js
